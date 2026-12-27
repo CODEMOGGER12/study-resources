@@ -1,0 +1,16 @@
+LINEAR EQUATIONS: ANSWER KEY
+Worksheet 4A
+
+ 1.  2x − 7 = 9           x = 8
+ 2.  3x + 1 = 13          x = 4
+ 3.  4x + 8 = 28          x = 5
+ 4.  6x + 4 = 28          x = 4
+ 5.  8x − 4 = −44         x = −5
+ 6.  7x − 14 = 14         x = 4
+ 7.  7x + 13 = 6          x = −1
+ 8.  8x + 13 = −43        x = −7
+
+Common mistakes
+- Forgetting to change the sign when moving a term across the equals sign
+- Dividing only one side by the coefficient of x
+- Leaving out the check at the end

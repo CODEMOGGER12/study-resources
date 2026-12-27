@@ -1,0 +1,7 @@
+CALCULATOR TIPS
+
+1. Check that it is in degree mode (DEG) before any trigonometry question.
+2. Use the fraction key instead of dividing, so answers stay exact.
+3. Put brackets around negative numbers before squaring: (-3)^2 = 9, not -9.
+4. Store long decimals in memory instead of retyping a rounded value.
+5. Estimate first. If the screen disagrees by a factor of ten, look for a typing slip.

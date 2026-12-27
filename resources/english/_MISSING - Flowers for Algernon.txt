@@ -1,0 +1,12 @@
+MISSING BOOK
+
+"Flowers for Algernon - Daniel Keyes.pdf" belongs in this folder, but it could
+not be found on this Mac (searched by name and by content on 27 December 2026).
+
+To add it:
+1. Copy the PDF into this folder (resources/english/).
+2. Run:  node scripts/build-manifest.mjs
+3. Refresh the site, then delete this note.
+
+This note does not show up on the site, because the script skips files whose
+names start with an underscore.

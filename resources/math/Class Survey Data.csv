@@ -1,0 +1,241 @@
+Response,Grade,Travel method,Travel minutes,Sleep hours,Study hours per week,Favourite subject
+1,10,Metro,24,8.5,6,Art
+2,9,Bus,24,9.0,16,Math
+3,10,Walk,25,6.5,3,Individuals and Societies
+4,8,Bike,11,7.5,12,Math
+5,10,Metro,50,9.5,17,PE
+6,8,Walk,16,6.0,2,Art
+7,8,Bike,29,8.5,6,Individuals and Societies
+8,8,Bus,50,6.0,10,Math
+9,10,Bike,51,6.0,17,English
+10,10,Car,39,7.0,5,English
+11,9,Walk,44,8.5,14,Science
+12,8,Walk,51,6.5,13,Individuals and Societies
+13,8,Metro,48,9.5,18,PE
+14,9,Bus,41,9.5,8,English
+15,9,Metro,33,7.0,12,PE
+16,9,Bike,25,6.5,7,Individuals and Societies
+17,10,Bike,49,9.5,5,Art
+18,8,Car,32,9.0,18,Science
+19,8,Car,12,8.5,10,Art
+20,9,Bike,22,9.0,2,English
+21,9,Bus,41,7.0,6,Art
+22,9,Walk,44,9.0,17,Individuals and Societies
+23,10,Metro,5,9.0,12,PE
+24,10,Walk,11,6.0,3,Math
+25,8,Bike,53,6.5,4,English
+26,10,Bus,27,9.5,9,PE
+27,10,Bus,25,6.0,5,PE
+28,10,Walk,52,8.0,4,English
+29,9,Walk,8,7.0,12,Art
+30,9,Metro,7,7.5,7,Math
+31,8,Car,8,6.5,17,PE
+32,10,Car,48,9.5,15,Art
+33,9,Bus,25,7.5,10,Art
+34,10,Bike,36,8.5,17,Individuals and Societies
+35,10,Car,29,9.5,18,Science
+36,8,Bus,49,8.5,14,Individuals and Societies
+37,10,Bus,16,9.0,3,Individuals and Societies
+38,10,Bike,40,8.0,9,Individuals and Societies
+39,9,Metro,18,8.5,9,Science
+40,8,Car,16,9.5,15,Science
+41,10,Metro,10,7.0,17,Math
+42,8,Bus,5,8.5,17,English
+43,8,Metro,40,6.5,3,Art
+44,8,Metro,34,9.0,4,English
+45,10,Metro,32,8.0,15,PE
+46,10,Car,9,6.0,12,English
+47,9,Bus,15,8.0,12,PE
+48,8,Metro,6,8.5,8,PE
+49,9,Metro,9,9.5,10,PE
+50,9,Metro,45,8.5,17,Individuals and Societies
+51,8,Bike,12,6.5,18,Individuals and Societies
+52,8,Walk,17,9.5,16,Individuals and Societies
+53,8,Walk,5,7.5,11,Math
+54,8,Car,15,6.0,2,Math
+55,9,Car,46,8.5,10,PE
+56,9,Bike,54,9.0,18,PE
+57,9,Metro,12,6.0,14,Art
+58,9,Car,24,7.5,4,Math
+59,8,Bus,21,6.5,12,Math
+60,8,Walk,47,9.0,2,PE
+61,8,Car,51,9.0,2,Individuals and Societies
+62,8,Bike,26,6.0,4,PE
+63,10,Bus,48,9.0,7,Science
+64,8,Bus,49,9.0,13,Science
+65,10,Metro,46,9.0,18,PE
+66,8,Bike,20,9.0,4,Individuals and Societies
+67,9,Metro,28,9.0,16,Math
+68,8,Walk,5,8.0,15,Art
+69,10,Metro,46,6.5,11,Science
+70,9,Car,43,8.0,8,Science
+71,8,Bike,44,7.0,6,Art
+72,9,Metro,33,7.0,12,Art
+73,9,Car,12,6.5,4,Science
+74,9,Metro,37,7.5,7,Science
+75,8,Walk,6,7.5,8,Math
+76,9,Car,27,6.0,16,English
+77,8,Walk,14,7.5,5,Art
+78,9,Bike,44,7.5,16,PE
+79,8,Bike,42,9.5,11,Individuals and Societies
+80,8,Metro,5,6.0,7,Individuals and Societies
+81,10,Bike,32,6.5,11,PE
+82,8,Metro,39,8.0,18,English
+83,8,Bike,30,8.0,13,PE
+84,8,Bike,55,9.0,13,Art
+85,8,Bike,33,7.5,2,Individuals and Societies
+86,9,Metro,20,8.5,17,Art
+87,9,Walk,16,7.5,9,Math
+88,9,Bike,47,6.0,7,Art
+89,9,Bus,19,6.0,8,Science
+90,9,Car,32,7.5,12,Individuals and Societies
+91,10,Car,47,9.5,13,Science
+92,9,Walk,18,6.0,16,Math
+93,8,Bike,15,7.0,4,PE
+94,8,Bike,43,6.0,16,Individuals and Societies
+95,10,Metro,7,6.5,2,Individuals and Societies
+96,9,Bus,31,9.0,14,PE
+97,8,Walk,36,8.5,3,English
+98,9,Bike,39,8.5,4,Individuals and Societies
+99,10,Bike,41,6.5,17,Math
+100,9,Bike,25,7.5,18,Science
+101,9,Bike,9,6.5,5,Individuals and Societies
+102,9,Metro,32,6.5,10,Art
+103,8,Car,46,7.5,5,Math
+104,9,Car,10,9.0,2,Individuals and Societies
+105,10,Metro,38,8.5,16,English
+106,10,Car,4,6.0,3,Math
+107,9,Walk,15,7.0,13,English
+108,8,Bike,43,8.5,16,English
+109,8,Car,25,8.0,8,Art
+110,10,Metro,25,7.0,18,PE
+111,10,Bus,53,9.5,14,Art
+112,9,Metro,13,7.5,9,PE
+113,10,Bike,35,6.0,7,PE
+114,9,Walk,32,9.5,2,Individuals and Societies
+115,10,Car,48,9.5,17,Math
+116,10,Bus,40,6.0,9,Math
+117,8,Bus,20,7.5,2,Science
+118,9,Metro,46,6.0,9,Art
+119,9,Walk,10,7.5,2,English
+120,9,Walk,54,9.5,11,Math
+121,9,Bike,18,7.5,7,Science
+122,8,Walk,15,8.0,13,Math
+123,10,Walk,9,8.5,13,PE
+124,9,Metro,7,6.5,4,Science
+125,8,Bus,5,6.5,10,Individuals and Societies
+126,8,Car,36,6.5,17,PE
+127,10,Metro,39,6.5,8,Science
+128,8,Walk,25,9.0,12,PE
+129,10,Metro,31,6.0,7,Individuals and Societies
+130,9,Bike,47,7.5,15,Science
+131,9,Walk,33,6.0,10,Science
+132,9,Walk,29,6.5,11,Math
+133,8,Bike,33,9.0,16,PE
+134,10,Metro,24,9.5,8,Science
+135,8,Walk,9,6.0,11,PE
+136,8,Walk,6,8.5,18,Individuals and Societies
+137,10,Metro,42,8.0,12,Math
+138,9,Car,31,8.0,12,Art
+139,9,Bike,21,9.0,2,Math
+140,10,Metro,14,6.0,5,Math
+141,9,Bike,36,7.5,16,Math
+142,10,Metro,27,7.0,5,Art
+143,8,Bus,38,6.0,11,Individuals and Societies
+144,8,Metro,16,8.0,2,Individuals and Societies
+145,9,Bus,35,7.0,10,Science
+146,10,Metro,53,9.5,2,English
+147,9,Car,10,8.0,6,Science
+148,9,Metro,22,6.0,4,English
+149,8,Metro,42,8.5,16,Math
+150,9,Metro,10,7.5,8,PE
+151,9,Metro,6,6.5,16,Individuals and Societies
+152,9,Walk,30,7.5,14,Art
+153,8,Walk,9,7.5,17,Art
+154,10,Metro,48,8.5,7,PE
+155,10,Bike,30,8.5,13,Art
+156,8,Metro,41,6.5,8,Math
+157,10,Bus,22,9.0,13,PE
+158,8,Bike,46,6.0,14,Science
+159,8,Walk,15,7.5,18,Art
+160,9,Walk,25,6.5,18,Math
+161,8,Bike,18,9.5,4,English
+162,10,Car,55,7.0,2,PE
+163,9,Bus,51,8.5,14,PE
+164,9,Metro,41,6.0,10,Math
+165,9,Bus,41,7.5,2,Individuals and Societies
+166,10,Bike,30,8.0,11,PE
+167,10,Bus,39,9.5,14,PE
+168,10,Bike,48,6.0,11,Science
+169,10,Walk,42,7.0,10,Science
+170,8,Bike,7,7.5,3,Math
+171,8,Car,40,9.0,5,Math
+172,9,Walk,50,9.0,11,Individuals and Societies
+173,10,Metro,13,8.5,10,Individuals and Societies
+174,8,Metro,11,9.5,9,Science
+175,8,Bus,30,8.5,16,Science
+176,9,Metro,29,9.5,13,Science
+177,9,Bus,20,6.0,10,Science
+178,9,Bike,31,9.5,4,English
+179,10,Bus,34,7.5,13,Art
+180,8,Walk,24,7.5,14,Math
+181,10,Walk,51,7.5,12,Art
+182,9,Car,4,7.5,17,Science
+183,10,Car,6,7.5,9,Individuals and Societies
+184,9,Bus,15,6.0,9,PE
+185,8,Metro,14,7.0,16,Art
+186,10,Metro,49,7.5,6,Science
+187,8,Bike,37,7.5,15,Art
+188,10,Walk,47,8.5,12,English
+189,9,Metro,55,8.0,12,PE
+190,8,Car,23,9.5,13,Individuals and Societies
+191,8,Bike,46,6.0,13,Individuals and Societies
+192,10,Walk,10,8.0,12,Math
+193,8,Metro,31,6.5,12,Art
+194,8,Car,17,7.0,8,Art
+195,9,Metro,13,9.5,9,Science
+196,10,Bike,47,6.5,18,Math
+197,10,Bus,14,8.0,11,PE
+198,8,Metro,24,9.0,15,PE
+199,9,Metro,11,7.5,16,PE
+200,8,Bus,46,8.0,6,Art
+201,9,Car,19,9.5,18,English
+202,10,Metro,48,6.5,5,Math
+203,9,Bike,52,6.0,16,Science
+204,8,Walk,26,8.0,2,Science
+205,9,Bus,27,8.5,5,Math
+206,10,Bike,40,9.5,8,English
+207,9,Walk,42,9.5,18,English
+208,9,Car,24,6.5,15,PE
+209,9,Walk,35,6.5,6,Individuals and Societies
+210,9,Metro,5,8.5,13,PE
+211,8,Bus,43,7.5,17,Math
+212,8,Walk,14,8.5,15,Math
+213,10,Car,19,7.5,7,PE
+214,8,Bus,25,6.5,5,English
+215,10,Metro,9,8.0,11,Art
+216,9,Walk,52,9.0,6,PE
+217,10,Walk,41,9.0,9,English
+218,10,Metro,48,9.5,17,English
+219,9,Walk,26,6.0,2,Individuals and Societies
+220,10,Metro,52,7.0,13,Art
+221,10,Bus,10,9.5,18,PE
+222,8,Metro,26,7.5,12,English
+223,10,Bus,4,6.0,8,PE
+224,8,Bike,40,6.0,15,English
+225,8,Metro,27,6.5,2,English
+226,8,Bus,39,8.5,12,English
+227,8,Bus,38,6.0,3,Math
+228,9,Car,13,8.5,9,English
+229,8,Walk,43,8.0,17,PE
+230,10,Walk,14,6.5,5,Science
+231,10,Bus,25,8.5,11,Math
+232,10,Bus,18,7.0,5,Art
+233,9,Bike,44,6.0,3,English
+234,8,Metro,43,6.5,16,Individuals and Societies
+235,10,Metro,39,8.5,12,PE
+236,9,Metro,12,7.0,7,Science
+237,9,Bus,8,7.0,5,PE
+238,8,Car,48,6.5,4,Individuals and Societies
+239,10,Metro,21,6.5,10,Math
+240,8,Bike,29,6.5,6,Science

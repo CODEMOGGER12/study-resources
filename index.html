@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Resources</title>
+  <meta name="description" content="Download notes, worksheets and revision sheets for Math, English, and Individuals & Societies.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='8' width='7' height='20' rx='2' fill='%232450c8'/%3E%3Crect x='12' y='4' width='7' height='24' rx='2' fill='%23c42a6b'/%3E%3Crect x='22' y='7' width='7' height='21' rx='2' fill='%230f8468' transform='rotate(-9 25 18)'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-subject="math">
+  <a class="skip-link" href="#files">Skip to files</a>
+
+  <!-- Icons, reused with <use href="#..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="icon-math"><path d="M7.5 4.5v6M4.5 7.5h6M14 7.5h5.5M5.2 14.7l4.6 4.6M9.8 14.7l-4.6 4.6M14 15.2h5.5M14 18.8h5.5"/></g>
+      <g id="icon-english"><path d="M12 6.8C10 5.2 7.2 4.6 3.5 4.8v13c3.7-.2 6.5.4 8.5 2 2-1.6 4.8-2.2 8.5-2v-13c-3.7-.2-6.5.4-8.5 2zM12 6.8v13"/></g>
+      <g id="icon-individuals-societies"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.7 5.3 3.7 8.5s-1.2 6-3.7 8.5c-2.5-2.5-3.7-5.3-3.7-8.5s1.2-6 3.7-8.5z"/></g>
+
+      <g id="icon-pdf"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5zM13.5 3v5.5H19"/><path d="M8.6 17.3c1.9-1 3.5-3.9 3.3-5.5-.2-1-1.3-.8-1.2.3.2 1.8 2.2 3.7 3.9 3.9 1.2.1 1.2-.9.1-1-1.7-.2-4.5.5-5.9 1.5-.8.6-.7 1.1-.2.8z"/></g>
+      <g id="icon-doc"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5zM13.5 3v5.5H19M8.5 12.5h7M8.5 16.5h4.5"/></g>
+      <g id="icon-text"><path d="M5 6h14M5 10.5h14M5 15h14M5 19.5h8"/></g>
+      <g id="icon-image"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="8.7" cy="9.5" r="1.6"/><path d="M4 17l4.7-4.2 3.3 3 3.7-4.3 4.8 5"/></g>
+      <g id="icon-sheet"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></g>
+      <g id="icon-archive"><path d="M4 8.5h16V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 8.5L5.8 4.8A1.5 1.5 0 0 1 7.2 4h9.6a1.5 1.5 0 0 1 1.4.8L20 8.5M10 12.5h4"/></g>
+      <g id="icon-other"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5zM13.5 3v5.5H19"/></g>
+
+      <g id="icon-download"><path d="M12 4v11M7.5 10.8L12 15.3l4.5-4.5M5 19.5h14"/></g>
+      <g id="icon-search"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20 20"/></g>
+    </defs>
+  </svg>
+
+  <div class="layout">
+    <header class="sidebar">
+      <p class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="spine-1" x="3" y="8" width="7" height="20" rx="2"/><rect class="spine-2" x="12" y="4" width="7" height="24" rx="2"/><rect class="spine-3" x="22" y="7" width="7" height="21" rx="2" transform="rotate(-9 25 18)"/></svg>
+        Study Resources
+      </p>
+      <nav class="nav" aria-label="Subjects">
+        <a class="nav__link" href="#math" data-subject="math">
+          <span class="nav__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-math"/></svg></span>
+          <span>Math</span>
+        </a>
+        <a class="nav__link" href="#english" data-subject="english">
+          <span class="nav__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-english"/></svg></span>
+          <span>English</span>
+        </a>
+        <a class="nav__link" href="#individuals-societies" data-subject="individuals-societies">
+          <span class="nav__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-individuals-societies"/></svg></span>
+          <span>Individuals &amp; Societies</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <div class="subject">
+        <div class="subject__text">
+          <h1 id="subject-title">Math</h1>
+          <p id="subject-description"></p>
+        </div>
+
+        <!-- One drawing per subject; CSS shows the matching one -->
+        <svg class="motif" data-for="math" viewBox="0 0 320 168" aria-hidden="true">
+          <path class="faint" d="M20 0v168M50 0v168M80 0v168M110 0v168M170 0v168M200 0v168M230 0v168M260 0v168M290 0v168M0 14h320M0 44h320M0 74h320M0 104h320"/>
+          <path class="mid" d="M140 0v168M0 134h320"/>
+          <path d="M74 -10Q160 320 246 -10"/>
+          <path class="mid" d="M171.2 168L273.1 -4" stroke-dasharray="7 7"/>
+          <circle class="solid" cx="197.8" cy="123.1" r="6.5"/>
+        </svg>
+        <svg class="motif" data-for="english" viewBox="0 0 320 168" aria-hidden="true">
+          <rect class="wash" x="66" y="59" width="150" height="24" rx="4"/>
+          <path class="text-line" d="M70 23h196M70 47h224M70 71h142M232 71h54M70 95h208M70 119h84M174 119h112M70 143h168"/>
+          <path d="M70 131c7-6 14-6 21 0s14 6 21 0 14-6 21 0 14 6 21 0"/>
+          <path d="M44 14h-12v74h12"/>
+          <path d="M26 118l14 14M40 118l-14 14M33 115v20M23 125h20"/>
+        </svg>
+        <svg class="motif" data-for="individuals-societies" viewBox="0 0 320 168" aria-hidden="true">
+          <path class="faint" d="M20 178C-4 96 66 22 150 20s190 30 186 112M52 178C32 112 88 52 154 48s150 26 148 90 -10 40-10 40M86 178c-20-52 22-98 72-102s112 20 112 64 -14 38-14 38M118 178c-16-36 10-70 44-74s76 14 76 44 -12 30-12 30"/>
+          <path class="mid" d="M42 150C80 96 118 150 160 118S214 40 268 52" stroke-dasharray="7 7"/>
+          <circle class="solid" cx="42" cy="150" r="6.5"/>
+          <path class="solid" d="M268 54c-11-13-16-20-16-28a16 16 0 0 1 32 0c0 8-5 15-16 28z"/>
+          <circle class="hole" cx="268" cy="26" r="5.5"/>
+        </svg>
+      </div>
+
+      <form class="toolbar" role="search" onsubmit="return false">
+        <div class="search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"/></svg>
+          <label class="visually-hidden" for="search" id="search-label">Search files</label>
+          <input id="search" type="search" placeholder="Search files" autocomplete="off" spellcheck="false">
+        </div>
+        <fieldset class="filter">
+          <legend class="visually-hidden">File type</legend>
+          <label><input type="radio" name="type" value="all" checked><span>All</span></label>
+          <label><input type="radio" name="type" value="pdf"><span>PDF</span></label>
+          <label><input type="radio" name="type" value="docs"><span>Docs</span></label>
+          <label><input type="radio" name="type" value="images"><span>Images</span></label>
+          <label><input type="radio" name="type" value="other"><span>Other</span></label>
+        </fieldset>
+      </form>
+
+      <section class="card" id="files" tabindex="-1" aria-labelledby="files-title">
+        <h2 class="visually-hidden" id="files-title">Files</h2>
+        <p class="count" id="count" role="status"></p>
+        <ul class="files" id="file-list"></ul>
+        <div class="empty" id="empty" hidden>
+          <svg class="empty__art" viewBox="0 0 160 120" aria-hidden="true">
+            <path class="wash" d="M22 34a8 8 0 0 1 8-8h28l10 12h58a8 8 0 0 1 8 8v52a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8z"/>
+            <path class="paper" d="M50 14h44l14 14v46H50z"/>
+            <path d="M94 14v14h14M62 36h20M62 48h32"/>
+            <path class="front" d="M16 58a6 6 0 0 1 6-7h112a6 6 0 0 1 6 7l-7 42a8 8 0 0 1-8 6H31a8 8 0 0 1-8-6z"/>
+            <path d="M68 78h20"/>
+          </svg>
+          <h2 id="empty-title"></h2>
+          <p id="empty-text"></p>
+          <button class="button" type="button" id="reset">Show all files</button>
+        </div>
+      </section>
+
+      <noscript><p class="noscript">This page needs JavaScript to list the files. You can also open the resources folder directly.</p></noscript>
+    </main>
+  </div>
+
+  <script src="resources-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
