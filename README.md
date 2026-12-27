@@ -46,3 +46,5 @@ Why `offline/` exists: Chrome, Edge and Brave ignore the download setting on pag
 ## Put it online
 
 Upload the folder to any static host, such as GitHub Pages or Netlify. You can leave out `offline/` and `scripts/`, because a hosted site does not use them.
+
+Keep the empty `.nojekyll` file. It tells GitHub Pages to serve every file as it is, so Markdown files stay downloadable.
